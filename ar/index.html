@@ -56,7 +56,7 @@
           </a>
         </div>
 
-        <p class="credit">الأسماء الثلاثة من تقييمات المرضى على خرائط Google، ويُرفع اسم أي طبيبة من هذه الصفحة إذا تركت العيادة.</p>
+        <p class="credit">الأسماء الثلاثة من تقييمات المرضى على خرائط Google.</p>
       </div>
 
       <aside class="stub" aria-labelledby="week-head">
@@ -165,7 +165,7 @@
     <div class="foot-lines">
       <p>معاينة غير رسمية للموقع · أُعدّت لمراجعة العيادة فقط · وليست الموقع الرسمي للعيادة.</p>
       <p>معلومات عامة، وليست نصيحة طبية.</p>
-      <p>ساعات العمل والعنوان والهاتف من صفحة العيادة العامة على خرائط Google، بتاريخ 17 ديسمبر 2026. الأسماء من تقييمات المرضى العامة على خرائط Google. الصور من صفحة العيادة العامة على خرائط Google.</p>
+      <p>ساعات العمل والعنوان والهاتف من صفحة العيادة العامة على خرائط Google، بتاريخ 17 ديسمبر 2026. الأسماء من تقييمات المرضى العامة على خرائط Google، ويُرفع اسم أي طبيبة من هذه الصفحة إذا تركت العيادة. الصور من صفحة العيادة العامة على خرائط Google.</p>
       <p>الموقع من إعداد <a href="https://flyboiilii-ai.github.io/" target="_blank" rel="noreferrer">هادي أشرف</a>.</p>
     </div>
   </div>
@@ -176,5 +176,20 @@
   <a class="btn btn-call" href="tel:+966535315324">اتصال</a>
 </nav>
 
+<script>
+(function(){
+  var bar=document.querySelector('.mobile-bar');
+  if(!bar)return;
+  var on=false;
+  function upd(){
+    var y=window.scrollY||document.documentElement.scrollTop||0;
+    var next=y>120;
+    if(next!==on){on=next;bar.classList.toggle('is-on',on);}
+  }
+  window.addEventListener('scroll',upd,{passive:true});
+  window.addEventListener('resize',upd);
+  upd();
+})();
+</script>
 </body>
 </html>

@@ -56,7 +56,7 @@
           </a>
         </div>
 
-        <p class="credit">The three names come from the clinic's public Google reviews. A name comes off this page if that dentist leaves the clinic.</p>
+        <p class="credit">The three names come from the clinic's public Google reviews.</p>
       </div>
 
       <aside class="stub" aria-labelledby="week-head">
@@ -169,7 +169,7 @@
     <div class="foot-lines">
       <p>Unofficial website preview · Made for the clinic's review only · Not the clinic's official site.</p>
       <p>General information, not medical advice.</p>
-      <p>Hours, address and phone from the clinic's public Google listing, checked 17 December 2026. Names from the clinic's public Google reviews. Photos from the clinic's public Google listing.</p>
+      <p>Hours, address and phone from the clinic's public Google listing, checked 17 December 2026. Names from the clinic's public Google reviews, and a name comes off this page if that dentist leaves the clinic. Photos from the clinic's public Google listing.</p>
       <p>Site by <a href="https://flyboiilii-ai.github.io/" target="_blank" rel="noreferrer">Hady Ashraf</a>.</p>
     </div>
   </div>
@@ -180,5 +180,20 @@
   <a class="btn btn-call" href="tel:+966535315324">Call</a>
 </nav>
 
+<script>
+(function(){
+  var bar=document.querySelector('.mobile-bar');
+  if(!bar)return;
+  var on=false;
+  function upd(){
+    var y=window.scrollY||document.documentElement.scrollTop||0;
+    var next=y>120;
+    if(next!==on){on=next;bar.classList.toggle('is-on',on);}
+  }
+  window.addEventListener('scroll',upd,{passive:true});
+  window.addEventListener('resize',upd);
+  upd();
+})();
+</script>
 </body>
 </html>
