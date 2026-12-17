@@ -72,7 +72,7 @@ html[dir="rtl"] .bar-link{font-family:var(--arabic);letter-spacing:0;text-transf
   background:linear-gradient(180deg,rgba(12,21,18,.45) 0%,rgba(12,21,18,.10) 34%,rgba(12,21,18,.62) 100%);
 }
 .hero-cap{
-  position:absolute;inset-inline-start:14px;top:12px;z-index:2;margin:0;
+  position:absolute;inset-inline-start:14px;bottom:clamp(70px,9vw,132px);z-index:2;margin:0;
 }
 .hero-cap span{
   display:inline-block;font-size:11px;letter-spacing:.07em;text-transform:uppercase;
@@ -100,10 +100,24 @@ html[dir="rtl"] .hero-cap span{font-family:var(--arabic);letter-spacing:0;text-t
 }
 html[dir="rtl"] .eyebrow{font-family:var(--arabic);letter-spacing:.06em;font-size:12px}
 h1{
-  margin:0;font-family:var(--serif);font-weight:600;letter-spacing:-.025em;
-  font-size:clamp(2.5rem,7vw,3.9rem);line-height:.94;
+  margin:0;font-family:var(--serif);font-weight:400;letter-spacing:-.018em;
+  font-size:clamp(1.72rem,4vw,2.6rem);line-height:1.14;text-wrap:balance;
 }
-html[dir="rtl"] h1{font-family:var(--arabic);font-weight:600;letter-spacing:0;line-height:1.1}
+h1 strong{font-weight:600}
+html[dir="rtl"] h1{font-family:var(--arabic);font-weight:400;letter-spacing:0;line-height:1.4}
+html[dir="rtl"] h1 strong{font-weight:600}
+.wordmark-line{
+  margin:0 0 12px;font-family:var(--serif);font-size:1rem;letter-spacing:.01em;color:var(--muted);
+}
+.wordmark-line .wl-ar{font-family:var(--arabic);font-size:1.02rem}
+.lang-switch{
+  position:absolute;inset-inline-end:14px;top:12px;z-index:2;text-decoration:none;
+  font-size:12px;letter-spacing:.04em;color:rgba(255,253,247,.92);
+  background:rgba(12,21,18,.5);border:1px solid rgba(255,253,247,.18);border-radius:999px;
+  padding:7px 12px;backdrop-filter:blur(4px);
+}
+html[dir="rtl"] .lang-switch{font-family:var(--sans)}
+.lang-switch:hover{background:rgba(12,21,18,.72)}
 .name-alt{
   margin:6px 0 0;font-family:var(--arabic);font-size:1.05rem;color:var(--muted);direction:ltr;
 }
