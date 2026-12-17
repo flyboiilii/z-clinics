@@ -222,6 +222,7 @@ blockquote p{
 .quote-who{
   margin:22px 0 0;font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);
 }
+html[dir="rtl"] .quote-who{font-family:var(--arabic);text-transform:none;letter-spacing:0;font-size:13.5px}
 
 /* find it */
 .find{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,44px);align-items:start;margin-top:clamp(24px,4vw,36px)}
