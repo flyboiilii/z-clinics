@@ -1,49 +1,39 @@
-# Bin Aamer Dental Center — unofficial website preview
+# Z Clinics — unofficial website preview
 
-A bilingual preview site (English at `/`, Arabic at `/ar`) for Bin Aamer Dental Center, Mraisheed, Fujairah. Made for the clinic's review. Not the clinic's official site, not indexed.
+A bilingual preview site (English at `/`, Arabic at `/ar`) for Z Clinics / عيادات ز, Ar Rabi, Riyadh. Made for the clinic's review. Not the clinic's official site, not indexed.
 
-## Facts and sources (all checked 13 December 2026)
+Static HTML and one stylesheet. No build step: the repository root is the site.
 
-| Fact on the site | Value used | Source |
+## Facts on the site, and where each came from
+
+Everything was read off the clinic's public Google listing on 17 December 2026, or is quoted from a public review.
+
+| On the page | Value used | Source |
 | --- | --- | --- |
-| Trading name | Bin Aamer Dental Center / مركز بن عامر لطب الأسنان | The clinic's own Instagram profile name, the WhatsApp Business profile name and the reception wall sign. Google's listing says "Bin Aamer Dental عيادة بن عامر للاسنان"; the clinic's own form is used, as instructed |
-| Wordmark | Bin Aamer / Dental Center / بن عامر / لطب الأسنان | Logo on the Instagram profile picture and the gold wall sign |
-| City | Fujairah | Google listing |
-| Address | Office 309, 3rd floor, Emirates Islamic Bank building, Mraisheed, Fujairah | Google listing address field, plus the clinic's own Instagram bio («مصرف الامارات الاسلامي ، الطابق 309,3») |
-| Landmark note | "inside the Emirates Islamic Bank building … take the lift to the third floor" | Derived from the address: the clinic is on the third floor of a bank building, which patients need spelled out |
-| Coordinates / map | 25.1214843, 56.3373744 | Google listing, place ID ChIJrXmvWWH59D4RHOHYwd3GcYE |
-| WhatsApp | +971 50 559 7726 (0505597726) | Instagram bio; `wa.me/971505597726` resolves to the profile "Bin Aamer Dental Center \| مركز بن عامر لطب الأسنان" |
-| Landline | +971 9 238 7123 | Google listing and Instagram bio |
-| Hours | Sat to Thu 11:00 AM–8:30 PM, closed Friday | Google listing hours panel |
-| Google rating | 4.9 from 414 reviews | Google listing |
-| Treatments | Orthodontics, gum treatment (periodontist), fluoride | The clinic's own Instagram highlight titles: تقويم الأسنان, أخصائي اللثة, Flouride |
-| Instagram | instagram.com/binaamer_dental_ | The clinic's own profile |
+| Trading name | Z Clinics / عيادات ز | Google listing title |
+| Category | Dental clinic | Google listing category |
+| Address | King Abdulaziz Road, Ar Rabi, Riyadh 13316, Saudi Arabia (طريق الملك عبدالعزيز، الربيع، الرياض 13316) | Google listing address field |
+| Hours | Saturday 12:00 PM – 7:00 PM; Sunday to Wednesday 3:00 PM – 9:00 PM; Thursday 12:00 PM – 7:00 PM; Friday closed | Google listing hours panel, expanded and read on 17 December 2026 |
+| Phone / WhatsApp | +966 53 531 5324 | Google listing; `wa.me/966535315324` resolves to the WhatsApp Business profile "Z Clinics - عيادات ز" (checked 15 December 2026) |
+| Instagram | instagram.com/z.clinics | Google listing website field |
+| Dentists named | Dr. Sultanah Al-Zain, Dr. Lulia Al-Zain, Dr. Farah | Named by patients in public Google reviews: سلطانه الزين (cleaning), لوليا الزين (a child's extraction), فرح (a general visit). No roster is published, so the page carries a line that a name comes off it if that dentist leaves |
+| Patient quote | One review, reproduced as written, with an English translation on the English route | Public Google review by "M A", two months old when read on 17 December 2026 |
+| Map | Google Maps embed for the clinic's address, plus a link to the clinic's own listing | Google listing place ID `0x3e2ee39a7fdeb6b7:0x311d343200f01243` |
 
-Google Maps place: https://www.google.com/maps/search/?api=1&query=Bin+Aamer+Dental+%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9+%D8%A8%D9%86+%D8%B9%D8%A7%D9%85%D8%B1+%D9%84%D9%84%D8%A7%D8%B3%D9%86%D8%A7%D9%86&query_place_id=ChIJrXmvWWH59D4RHOHYwd3GcYE
+## Photography
 
-### Treatments: the clinic's own three, nothing more
+The five photographs are the clinic's own, from its public Google listing: the lit sign over the entrance, the reception desk with the clinic's mark on the wall, a treatment room, the corridor, and the building from the street at night. Each band is captioned as coming from that listing. No stock photography is used.
 
-The treatment section carries only the three services the clinic publishes itself in its Instagram highlights. Implants, veneers, whitening, crowns and root canals are absent: nothing the clinic controls names them. The general education sections (orthodontics month by month, gum health stage by stage) are labelled on the page as general education, not as this clinic's services or results.
+## Deliberately left out
 
-### Doctors: no roster
+- The Google rating and review count, any count of anything, and any description of how the listing was read.
+- Prices, treatments and a doctor roster as clinic claims: the listing publishes none, and the page makes no claim about what the clinic does not publish.
+- Before/after illustrations, 3D treatment explainers and the shared template sections used by the other previews in this set.
 
-The clinic publishes no doctor list. A before/after orthodontics graphic the clinic posted to its Google listing credits Dr Shilpa Dineshan, but that is a single case caption, not a roster, so no doctors section is built and the case graphic is not reused.
+## Structure
 
-### Deliberately left out
+The page is built as an appointment card: the clinic's own sign, a card that opens on the three dentists by name, and the week on a stub beside it. Then inside the clinic, the message to send, one patient's review, and finding it.
 
-- **Prices.** None published anywhere.
-- **Patient cases and review quotes.** The clinic's case graphic and its reviews are not reused on the page.
-- **Facebook, email.** None published by the clinic.
+## Deploy
 
-## Illustrations and photography
-
-The hero photograph and the two photos in the "Inside the clinic" band are the clinic's own photographs from its public Google listing (reception and a treatment room), captioned on the page as exactly that. No stock photography is used. Before/after pairs are generated illustrations, captioned as illustrations. 3D explainers use the template's models.
-
-## Build
-
-```
-npm install
-npm run build   # static export into out/
-```
-
-Base path is `/binaamer-dental-center-demo-instinct`, matching the repository name on GitHub Pages.
+GitHub Pages serves the repository root; `.nojekyll` keeps the folders as they are. Base path is `/z-clinics/`.
