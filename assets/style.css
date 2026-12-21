@@ -249,7 +249,7 @@ html[dir="rtl"] .find-list .k{font-family:var(--arabic);letter-spacing:.04em;fon
 .find-list .v{font-size:1rem}
 .find-list .v a{text-decoration:none;border-bottom:1px solid var(--line)}
 .map-frame{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#e7e2d5}
-.map-frame iframe{display:block;width:100%;height:clamp(240px,38vh,340px);border:0}
+.map-frame iframe{display:block;width:100%;height:clamp(300px,44vh,360px);border:0}
 .street{margin-top:16px}
 .street img{width:100%;border-radius:14px}
 .street figcaption{margin-top:8px;font-size:12.5px;color:var(--muted)}
