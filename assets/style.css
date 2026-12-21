@@ -321,3 +321,9 @@ footer{background:var(--ink);color:rgba(255,253,247,.86);padding:clamp(40px,6vw,
 /* tap targets: language switch and header actions at least 44px tall */
 a.lang,a.lang-switch{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;margin:-8px 0}
 @media (min-width:761px){a.lang,a.lang-switch{min-height:40px;margin:0}}
+
+/* three-dimensional poster */
+.p3d-fig{margin:26px 0 0;max-width:760px}
+.p3d-fig img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.p3d-fig figcaption{margin-top:10px;font-size:12.6px;color:var(--muted)}
+html[dir="rtl"] .p3d-fig figcaption{font-family:var(--arabic)}
